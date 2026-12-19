@@ -8,7 +8,7 @@ on:
 
 jobs:
   sync:
-    runs-on: ubuntu-slim
+    runs-on: worker
     permissions:
       contents: write
 
