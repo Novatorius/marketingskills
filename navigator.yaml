@@ -12,6 +12,9 @@ knowledgeDependencies:
       - global-definition-of-done
       - global-silent-failure-rules
       - global-pattern-decidability-doctrine
+      - global-test-proof-standard
+      - global-test-pipeline
+      - global-test-suite-integrity
   - initiative: navigator
     description: "Autonomous worker conventions"
     critical:
