@@ -1,13 +1,14 @@
 name: CI
 
 on:
-  push:
-    branches: [main]
   pull_request:
+    # A draft runs no tests. Marking it ready starts them, so keep ready_for_review here.
+    types: [opened, ready_for_review, synchronize, reopened]
     branches: [main]
 
 jobs:
   validate-skills:
+    if: github.event.pull_request.draft == false
     runs-on: worker
     steps:
       - uses: actions/checkout@v4
